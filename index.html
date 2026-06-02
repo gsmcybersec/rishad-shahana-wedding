@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Rishad ♥ Shahana | Wedding Invitation</title>
+  <meta name="description" content="Wedding invitation of Rishad Muhammed and Fathima Shahana">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <audio id="bgMusic" loop>
+    <source src="assets/song.mp3" type="audio/mpeg">
+  </audio>
+
+  <canvas id="dustCanvas"></canvas>
+
+  <section class="opening" id="opening">
+    <div class="opening-bg"></div>
+    <div class="opening-layer"></div>
+
+    <div class="opening-content">
+      <p class="arabic opening-bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+      <p class="opening-subtitle">Wedding Invitation</p>
+      <button id="openBtn">Open Invitation</button>
+    </div>
+  </section>
+
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-layer"></div>
+
+    <div class="hero-content">
+      <p class="arabic hero-bismillah reveal">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+      <p class="eyebrow reveal delay-1">Wedding Invitation</p>
+
+      <h1 class="hero-names reveal delay-2">
+        Rishad <span>♥</span> Shahana
+      </h1>
+
+      <div class="ornament reveal delay-3"><i></i><b>✦</b><i></i></div>
+
+      <p class="hero-date reveal delay-4">
+        Saturday · 11 July 2026 · Master Auditorium, Areekkad
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section quote reveal">
+      <p class="arabic verse">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا</p>
+      <p class="translation">“And of His signs is that He created for you mates from yourselves.”</p>
+      <div class="gold-line"></div>
+      <p class="reference">Surah Ar-Rum 30:21</p>
+    </section>
+
+    <section class="section invite reveal">
+      <div class="premium-card">
+        <p>With hearts full of joy and gratitude to Allah,</p>
+        <p>we joyfully invite you to celebrate the</p>
+
+        <h2>Nikah & Walima Reception</h2>
+
+        <p>of our beloved</p>
+        <h3>Rishad Muhammed <small>(Rishu)</small></h3>
+
+        <p class="with">with</p>
+
+        <h3>Fathima Shahana <small>(Ponnu)</small></h3>
+      </div>
+    </section>
+
+    <section class="section details reveal">
+      <p class="eyebrow">Mark Your Calendar</p>
+      <h2 class="section-title">Event Details</h2>
+      <div class="gold-line"></div>
+
+      <div class="details-grid">
+        <article>
+          <span>◈</span>
+          <p>Date</p>
+          <h3>Saturday<br><em>11 July 2026</em></h3>
+        </article>
+
+        <article>
+          <span>◈</span>
+          <p>Venue</p>
+          <h3>Master Auditorium<br><em>Areekkad</em></h3>
+        </article>
+
+        <article>
+          <span>◈</span>
+          <p>Programme</p>
+          <h3>Nikkah 10:00 AM<br><em>Reception 12:00 PM</em></h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="section countdown reveal">
+      <p class="eyebrow">Counting Down</p>
+      <h2 class="section-title">To the Blessed Day</h2>
+      <div class="gold-line"></div>
+
+      <div class="timer">
+        <div><strong id="days">00</strong><small>Days</small></div>
+        <div><strong id="hours">00</strong><small>Hours</small></div>
+        <div><strong id="mins">00</strong><small>Mins</small></div>
+        <div><strong id="secs">00</strong><small>Sec</small></div>
+      </div>
+    </section>
+
+    <section class="section location reveal">
+      <p class="eyebrow">Location</p>
+      <h2 class="section-title">Master Auditorium</h2>
+      <div class="gold-line"></div>
+
+      <p class="address">
+        Areekkad Road ITTILAKKAL, PO Ponmundam,<br>
+        Vailathur, Kerala 676106, India
+      </p>
+
+      <div class="map-frame">
+        <img src="assets/location.png" alt="Master Auditorium location map">
+      </div>
+
+      <p class="tap-note">Tap below for Google Maps navigation</p>
+
+      <a class="primary-btn" href="https://maps.app.goo.gl/5W85psvN3BVQcJ6X6" target="_blank">
+        View Location →
+      </a>
+    </section>
+
+    <section class="section rsvp reveal">
+      <div class="premium-card">
+        <p class="eyebrow">Join Us</p>
+        <h2 class="section-title">Will You Attend?</h2>
+        <p class="rsvp-note">Your presence will make the day even more special.</p>
+
+        <button onclick="handleRSVP('yes')" class="rsvp-btn yes">✓ Yes, In Sha Allah</button>
+        <button onclick="handleRSVP('no')" class="rsvp-btn no">✕ Unfortunately, I can't make it</button>
+
+        <p id="rsvpMessage"></p>
+      </div>
+    </section>
+
+    <section class="section gallery reveal">
+      <p class="eyebrow">Captured Moments</p>
+      <h2 class="section-title">Our Story</h2>
+      <div class="gold-line"></div>
+
+      <div class="photo-card">
+        <img src="assets/bg.jpeg" alt="Rishad and Shahana">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="ornament"><i></i><b>✦</b><i></i></div>
+
+    <p class="arabic dua">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا</p>
+    <p class="dua-meaning">May Allah bless you both</p>
+
+    <h2>Rishad <span>♥</span> Shahana</h2>
+    <p class="footer-meta">11 July 2026 · Master Auditorium, Areekkad</p>
+
+    <p class="malayalam-note">
+      നിങ്ങളുടെയും കുടുംബത്തിന്റെയും സാന്നിധ്യവും പ്രാർത്ഥനകളും ഞങ്ങൾ പ്രതീക്ഷിക്കുന്നു.
+    </p>
+
+    <div class="footer-actions">
+      <a class="whatsapp-share" target="_blank"
+        href="https://wa.me/?text=You%20are%20invited%20to%20the%20wedding%20of%20Rishad%20%26%20Shahana%20%F0%9F%92%8D%0Ahttps%3A%2F%2Frishad-and-shahana.vercel.app">
+        Share on WhatsApp
+      </a>
+    </div>
+
+    <p class="credit">Built by RF</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
